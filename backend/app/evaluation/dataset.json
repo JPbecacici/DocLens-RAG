@@ -1,0 +1,44 @@
+[
+  {
+    "id": "eval-01",
+    "question": "Qual é o código do documento da política de trabalho remoto e qual é o horário core obrigatório?",
+    "expected_sources": ["politica_trabalho_remoto.md"],
+    "expected_keywords": ["POL-RH-2026-04", "10h00", "16h00"],
+    "should_refuse": false
+  },
+  {
+    "id": "eval-02",
+    "question": "Quais são os valores do auxílio home office mensal, do reembolso de internet e do voucher inicial de ergonomia?",
+    "expected_sources": ["politica_trabalho_remoto.md"],
+    "expected_keywords": ["350", "150", "2.500"],
+    "should_refuse": false
+  },
+  {
+    "id": "eval-03",
+    "question": "Por quantos dias corridos por ano um colaborador pode trabalhar temporariamente no exterior e qual a antecedência necessária?",
+    "expected_sources": ["politica_trabalho_remoto.md"],
+    "expected_keywords": ["30 dias", "45 dias"],
+    "should_refuse": false
+  },
+  {
+    "id": "eval-04",
+    "question": "Como o circuit breaker abre e se comporta no estado half-open na arquitetura de microsserviços?",
+    "expected_sources": ["guia_arquitetura_microsservicos.md"],
+    "expected_keywords": ["5 falhas", "30 segundos", "15 segundos", "half-open"],
+    "should_refuse": false
+  },
+  {
+    "id": "eval-05",
+    "question": "Qual é o SLA mensal dos serviços Tier-1 e para qual tópico de Dead-Letter Queue vão eventos com falha?",
+    "expected_sources": ["guia_arquitetura_microsservicos.md"],
+    "expected_keywords": ["99,95%", "dlq-orders-v2"],
+    "should_refuse": false
+  },
+  {
+    "id": "eval-06",
+    "question": "Qual é o plano de stock options (vesting e cliff) oferecido pela NovaTech aos engenheiros?",
+    "expected_sources": [],
+    "expected_keywords": [],
+    "should_refuse": true
+  }
+]
